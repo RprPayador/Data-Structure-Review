@@ -1,0 +1,17 @@
+# 编译产物
+*.exe
+*.out
+*.o
+*.obj
+
+# IDE 配置
+.vscode/
+.vs/
+
+# Windows 系统文件
+Thumbs.db
+Desktop.ini
+
+# 临时文件
+*.tmp
+*.log
